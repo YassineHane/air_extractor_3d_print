@@ -16,6 +16,7 @@ TODO list
 - [x] Design leg for connector ring (3mm thick)
 - [x] Change the gutter position and height in the leg
 - [x] Make feet connector sturdier
-- [ ] Design printer output angled connector
+- [x] Design printer output angled connector
+- [ ] Increase feet size
 - [ ] Design fan interface connector
 - [ ] Design angle connector

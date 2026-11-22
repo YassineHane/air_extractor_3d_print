@@ -7,8 +7,8 @@ TODO list
 - [x] Test small print with previous design
 - [x] Test full-size print wiht previous design
 - [x] Design gutter addon for connector ring
-- [x] Add rotation-latch design into the connector ring
-- [x] Test the connector ring rotation-latch design
+- [x] Add rotation-latch design into the connector ring (later dropped in favour of the plug pegs)
+- [x] Test the connector ring rotation-latch design (dropped)
 - [x] Design plug connexion system for the connector ring
 - [x] Make plug connector smaller to print for better fit
 - [x] Make transparent sheet blocker in connector ring smaller (currently cannot fit the paper through because of warping in print)
@@ -17,6 +17,24 @@ TODO list
 - [x] Change the gutter position and height in the leg
 - [x] Make feet connector sturdier
 - [x] Design printer output angled connector
-- [ ] Increase feet size
-- [ ] Design fan interface connector
-- [ ] Design angle connector
+- [x] Increase feet size: not needed for now, current feet hold the weight (revisit if a joint sags)
+- [ ] Make the peg fit reproducible (pegs print lying flat, too tight, varies from peg to peg):
+        try a thickness that's a whole number of 0.2 mm layers (2.6 / 2.8 mm), or print upright with supports
+- [ ] Design angle connector: elbow_connector.blend is a draft (add the 4 peg holes, redesign)
+- [ ] Design fan interface connector (later): 60 mm 5 V fan with its frame cut off, rotor in a
+        ring-sized housing, blade-tip clearance = bypass, tuned in test runs
+- [ ] Decide booster positions by testing: airflow at the window with no booster,
+        1 at mid-route, then 2 at 1/3 and 2/3
+- [ ] Booster power: tap the chamber LED line (24 V) with a Y-splitter on its connector, then a 24 V -> 5 V
+        step-down converter. Measure the LED line first, set the converter to 5.0 V before connecting the fans,
+        run 24 AWG two-core wire in the gutter's wire channel. Fallback: USB charger on the printer's power strip
+- [ ] Find a way to make the K1C rear fan run during every print (ideally 100%; stock firmware only
+        switches it on above ~35-37 °C chamber temperature, and nothing in the current slicer settings turns it on)
+- [ ] Convert ring_connectors_v4_cleaned.blend and utility_gutter.blend from metres to the mm setup
+        (unit scale 0.001, scale objects and positions x1000 without applying, auto-merge 1.0),
+        check by re-exporting utility_gutter.stl in mm
+- [ ] Update the ring diagram to the v4 sizes (Ring 1 Ø64.1166, Ring 4 Ø79.092) and write documentation/ring_connector.md
+- [ ] Later: inline switch and/or speed control for the boosters (lower the converter's output voltage
+        or use a small PWM fan controller; a plain potentiometer in series would run hot)
+- [ ] Later: window-end adapter
+- [ ] Later: LED add-on for the gutter

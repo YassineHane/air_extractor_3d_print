@@ -20,7 +20,9 @@ TODO list
 - [x] Increase feet size: not needed for now, current feet hold the weight (revisit if a joint sags)
 - [ ] Make the peg fit reproducible (pegs print lying flat, too tight, varies from peg to peg):
         try a thickness that's a whole number of 0.2 mm layers (2.6 / 2.8 mm), or print upright with supports
-- [ ] Design angle connector: elbow_connector.blend is a draft (add the 4 peg holes, redesign)
+- [x] Add the 4 peg holes to the elbow rings (standard ring holes, in elbow_connector.blend and in the
+        3 elbow models of room_layout.blend; STLs in ready_to_print/elbow_connector{,_twist,_side}.stl)
+- [ ] Design angle connector: elbow_connector.blend is still a draft (redesign)
 - [ ] Design fan interface connector (later): 60 mm 5 V fan with its frame cut off, rotor in a
         ring-sized housing, blade-tip clearance = bypass, tuned in test runs
 - [ ] Decide booster positions by testing: airflow at the window with no booster,

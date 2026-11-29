@@ -19,7 +19,13 @@ TODO list
 - [x] Design printer output angled connector
 - [x] Increase feet size: not needed for now, current feet hold the weight (revisit if a joint sags)
 - [ ] Make the peg fit reproducible (pegs print lying flat, too tight, varies from peg to peg):
-        try a thickness that's a whole number of 0.2 mm layers (2.6 / 2.8 mm), or print upright with supports
+        try a thickness that's a whole number of 0.2 mm layers (2.6 / 2.8 mm), or print upright with supports.
+        The 4 long hose-end pegs (peg_long_hose_end, 53.2 mm) use the same 2.70 mm section: test one first
+- [x] Rigidify the cleat lip with an end wall: short cleats 2 mm (cleat_short, x18), hose-end cleat 3 mm;
+        the vertical run 2 cleats stay wall-less (cleat_vertical_run, x5) because their tongue fills the groove
+- [x] Hose-end joint r1_u01: run adapter gets a 10 mm plug into the leg bore (2 mm wall, 0.2 mm clearance) and
+        4 long flush pegs through adapter + leg + ring; both hose adapters at 512 segments (STLs in ready_to_print/)
+- [ ] Test print the hose-end joint: plug fit in the leg bore (PLUG_CLEAR in build_printer_hose.py) and long peg fit
 - [x] Add the 4 peg holes to the elbow rings (standard ring holes, in elbow_connector.blend and in the
         3 elbow models of room_layout.blend; STLs in ready_to_print/elbow_connector{,_twist,_side}.stl)
 - [ ] Design angle connector: elbow_connector.blend is still a draft (redesign)

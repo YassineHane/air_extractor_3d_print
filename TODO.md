@@ -26,6 +26,12 @@ TODO list
 - [x] Hose-end joint r1_u01: run adapter gets a 10 mm plug into the leg bore (2 mm wall, 0.2 mm clearance) and
         4 long flush pegs through adapter + leg + ring; both hose adapters at 512 segments (STLs in ready_to_print/)
 - [ ] Test print the hose-end joint: plug fit in the leg bore (PLUG_CLEAR in build_printer_hose.py) and long peg fit
+- [ ] Print and glue printer_adapter_cradle (crescent under the printer output connector, holds up the
+        printer hose adapter's flange; built by build_printer_hose.py, CRADLE_* parameters): print standing on its
+        front face with a brim, glue it with the adapter in place so it sits flush under the flange
+- [ ] Print and glue printer_adapter_guide (centring sleeve in the printer connector's outlet bore, 8 mm sticking
+        out into the printer hose adapter; GUIDE_* parameters in build_printer_hose.py): print as exported
+        (chamfered tip up), try it dry in both bores, then glue it in up to the groove
 - [x] Add the 4 peg holes to the elbow rings (standard ring holes, in elbow_connector.blend and in the
         3 elbow models of room_layout.blend; STLs in ready_to_print/elbow_connector{,_twist,_side}.stl)
 - [ ] Design angle connector: elbow_connector.blend is still a draft (redesign)
